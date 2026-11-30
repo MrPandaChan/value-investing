@@ -1834,7 +1834,7 @@ const stocks: StockItem[] = [
     url: "/value-investing/industry/电力设备/电池/宁德时代/",
     dividendPerYear: 2,
     remark:
-      "**快速增长型**，景气度↑，储能高增，全球市占率第一，中性情况下预计1.5%dy+15%~20%eps=16.5%~21.5%cagr，PE 19倍左右合理",
+      "**快速增长型**，景气度↑，储能高增，全球市占率第一，保守情况下预计3%dy+10%eps=13%cagr，PE 15倍左右合理",
     maxPositionRatio: 0.1,
     plan: {
       type: PlanType.PRICE,
