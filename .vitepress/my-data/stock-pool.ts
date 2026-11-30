@@ -1053,14 +1053,6 @@ const stocks: StockItem[] = [
   },
   {
     // 云铝股份
-    /**
-     * 正常化归母 92 亿（铝价 21,500 / 氧化铝 2,850），股本 34.68 亿
-     * 20.2 元 = 700 亿，正常化 7.6x，买入条件①（约 15% 安全边际）
-     * 16.5 元 = 572 亿，正常化 6.2x，成本韧性被验证后首批主仓
-     * 14.0 元 = 486 亿，正常化 5.3x，净现金占市值 35%，加满
-     * 31.7 元 = 1,100 亿，正常化 12x，减仓起点
-     * 38.9 元 = 1,350 亿，乐观区间上沿
-     */
     code: "000807",
     tags: [
       { tag: TagKey.COMMODITY, weight: 1 },
@@ -1078,7 +1070,6 @@ const stocks: StockItem[] = [
     plan: {
       type: PlanType.PRICE,
       price: [
-        { value: 20, quantity: 100 },
         { value: 18, quantity: 100 },
         { value: 16, quantity: 100 },
         { value: 14, quantity: 100 },
@@ -1098,14 +1089,6 @@ const stocks: StockItem[] = [
   },
   {
     // 神火股份
-    /**
-     * 正常化归母 60~70 亿（中枢 65 亿），股本 22.49 亿
-     * 19.0 元 = 427 亿，正常化 6.6x、PB 1.4，分批建仓起点
-     * 16.0 元 = 360 亿，接近悲观情景上沿（13~17 元），加大配置
-     * 14.0 元 = 315 亿，正常化 4.8x，磨底加满
-     * 30.0 元 = 675 亿，峰值利润 7x、PB 2.3，逐步减仓
-     * 36.0 元 = 810 亿，乐观区间上沿
-     */
     code: "000933",
     tags: [
       { tag: TagKey.COMMODITY, weight: 1 },
@@ -1123,7 +1106,6 @@ const stocks: StockItem[] = [
     plan: {
       type: PlanType.PRICE,
       price: [
-        { value: 19, quantity: 100 },
         { value: 17, quantity: 100 },
         { value: 15, quantity: 100 },
       ],
