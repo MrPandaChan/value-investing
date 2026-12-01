@@ -1051,10 +1051,13 @@ const stocks: StockItem[] = [
     dividendPerYear: 1,
     maxPositionRatio: 0.05,
     remark:
-      "**稳定增长型→缓慢增长型**，景气度↘，行业成熟期，应收款恶化，中性情况下预计5%dy+5%eps=10%cagr，股息率5%以上合理",
+      "**稳定增长型→缓慢增长型**，景气度↘，行业成熟期，应收款恶化，中性情况下预计5%dy+3%eps=8%cagr，股息率5%以上合理",
     plan: {
       type: PlanType.DIVIDEND,
-      dividend: [{ value: 0.054, quantity: 400 }],
+      dividend: [
+        { value: 0.054, quantity: 200 },
+        { value: 0.058, quantity: 400 },
+      ],
     },
     exit: {
       type: PlanType.DIVIDEND,
