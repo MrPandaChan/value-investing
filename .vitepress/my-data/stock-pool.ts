@@ -858,13 +858,13 @@ const stocks: StockItem[] = [
       { tag: TagKey.CONSUMER_SENSITIVITY, weight: 0.1 },
     ],
     industry: Industry.TELECOMMUNICATION_SERVICES,
-    qualityScore: 3,
+    qualityScore: 2.5,
     sharesHeld: 2500,
     url: "/value-investing/industry/通信/运营商/中国铁塔/",
     dividendPerYear: 2,
-    dividendAdjust: 0.8 * 1.2,
+    dividendAdjust: 0.8 * 1.1,
     remark:
-      "**缓慢增长型**，景气度→，折旧到期利润释放期，应收压力大，议价能力差，中性情况下预计7%dy0%~1%eps=7%~8%cagr，短期向好（折旧到期），股息率7%以上合理",
+      "**缓慢增长型**，景气度→，折旧到期利润释放期，应收账款压力大，没有议价能力，只能被动挨打，中性情况下预计7%dy+0%eps=7%cagr，股息率7%以上合理",
     maxPositionRatio: 0.03,
     plan: {
       type: PlanType.DIVIDEND,
