@@ -370,8 +370,8 @@ const stocks: StockItem[] = [
     ],
     industry: Industry.SEAPORTS_AND_SERVICES,
     qualityScore: 3.5,
-    sharesHeld: 1100,
-    cost: 7.816,
+    sharesHeld: 800,
+    cost: 6.781,
     url: "/value-investing/industry/交通运输/港口/青岛港/",
     remark:
       "**缓慢增长型**，景气度→，集装箱亮点液散承压，中性情况下预计4%dy+2%~4%eps=6%~8%cagr，股息率4%以上合理",
@@ -380,17 +380,18 @@ const stocks: StockItem[] = [
     plan: {
       type: PlanType.DIVIDEND,
       dividend: [
+        { value: 0.0345, quantity: 300 },
         { value: 0.0373, quantity: 400 },
         { value: 0.045, quantity: 500 },
       ],
     },
     exit: {
       type: PlanType.DIVIDEND,
-      dividend: [{ value: 0.032, quantity: 100 }],
+      dividend: [{ value: 0.03, quantity: 100 }],
     },
     strikePrice: {
       type: PlanType.DIVIDEND,
-      value: 0.045,
+      value: 0.04,
     },
   },
   {
@@ -448,7 +449,7 @@ const stocks: StockItem[] = [
     plan: {
       type: PlanType.DIVIDEND,
       dividend: [
-        { value: 0.0495, quantity: 100 },
+        { value: 0.05, quantity: 100 },
         { value: 0.055, quantity: 200 },
         { value: 0.06, quantity: 100 },
       ],
@@ -1841,7 +1842,7 @@ const stocks: StockItem[] = [
     maxPositionRatio: 0.1,
     plan: {
       type: PlanType.PRICE,
-      price: [{ value: 185, quantity: 100 }],
+      price: [{ value: 180, quantity: 100 }],
     },
     exit: {
       type: PlanType.PE,
@@ -2099,6 +2100,6 @@ const stocks: StockItem[] = [
  */
 
 /** 剩余现金（人民币），在持仓组合中作为"现金"显示，参与总市值和比例计算 */
-export const cash = ref(72283);
+export const cash = ref(75563);
 
 export { stocks };
