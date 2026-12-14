@@ -380,9 +380,9 @@ const stocks: StockItem[] = [
     plan: {
       type: PlanType.DIVIDEND,
       dividend: [
-        { value: 0.0345, quantity: 300 },
-        { value: 0.0373, quantity: 400 },
-        { value: 0.045, quantity: 500 },
+        { value: 0.035, quantity: 300 },
+        { value: 0.0375, quantity: 400 },
+        { value: 0.04, quantity: 500 },
       ],
     },
     exit: {
@@ -901,12 +901,12 @@ const stocks: StockItem[] = [
       "**缓慢增长型**，景气度↗，来水改善，电价小幅下行，中性情况下预计4%dy+3%~5%eps=8%~9%cagr，股息率4%以上合理",
     maxPositionRatio: 0.1,
     plan: {
-      type: PlanType.PRICE,
-      price: [
-        { value: 27.82, quantity: 100 },
-        { value: 27, quantity: 200 },
-        { value: 26, quantity: 300 },
-        { value: 25, quantity: 400 },
+      type: PlanType.DIVIDEND,
+      dividend: [
+        { value: 0.036, quantity: 100 },
+        { value: 0.037, quantity: 200 },
+        { value: 0.0385, quantity: 300 },
+        { value: 0.04, quantity: 400 },
       ],
     },
     exit: {
