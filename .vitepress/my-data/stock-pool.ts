@@ -278,8 +278,8 @@ const stocks: StockItem[] = [
     ],
     industry: Industry.TRADITIONAL_CHINESE_MEDICINE,
     qualityScore: 3,
-    sharesHeld: 200,
-    cost: 18.467,
+    sharesHeld: 100,
+    cost: 9.498,
     dividendPerYear: 1,
     remark:
       "**稳定增长型→缓慢增长型**，景气度→，贴膏板块见顶，竞争压力大，第二曲线待观察，销售费用率高，中性情况下预计5%dy+3%~5%eps=8%~10%cagr，PE13左右合理（护城河狭窄）",
@@ -288,8 +288,9 @@ const stocks: StockItem[] = [
     plan: {
       type: PlanType.DIVIDEND,
       dividend: [
-        { value: 0.055, quantity: 100 },
-        { value: 0.06, quantity: 200 },
+        { value: 0.0423, quantity: 100 },
+        { value: 0.05, quantity: 100 },
+        { value: 0.055, quantity: 200 },
       ],
     },
     exit: {
@@ -318,12 +319,12 @@ const stocks: StockItem[] = [
       "**周期型**，景气度↘，经济萎靡，新潮收购需跟踪，中性情况下预计7%dy+1%~2%eps=8%~9%cagr，适合CAPE估值，股息率7%以上合理",
     maxPositionRatio: 0.05,
     plan: {
-      type: PlanType.PRICE,
-      price: [{ value: 4.53, quantity: 1000 }],
+      type: PlanType.DIVIDEND,
+      dividend: [{ value: 0.063, quantity: 1000 }],
     },
     exit: {
-      type: PlanType.PRICE,
-      price: [{ value: 6.18, quantity: 100 }],
+      type: PlanType.DIVIDEND,
+      dividend: [{ value: 0.04, quantity: 100 }],
     },
     strikePrice: {
       type: PlanType.DIVIDEND,
@@ -380,8 +381,8 @@ const stocks: StockItem[] = [
     plan: {
       type: PlanType.DIVIDEND,
       dividend: [
-        { value: 0.035, quantity: 300 },
-        { value: 0.0375, quantity: 400 },
+        { value: 0.034, quantity: 300 },
+        { value: 0.037, quantity: 400 },
         { value: 0.04, quantity: 500 },
       ],
     },
@@ -905,8 +906,7 @@ const stocks: StockItem[] = [
       dividend: [
         { value: 0.036, quantity: 100 },
         { value: 0.037, quantity: 200 },
-        { value: 0.0385, quantity: 300 },
-        { value: 0.04, quantity: 400 },
+        { value: 0.038, quantity: 300 },
       ],
     },
     exit: {
@@ -1393,13 +1393,13 @@ const stocks: StockItem[] = [
     plan: {
       type: PlanType.DIVIDEND,
       dividend: [
-        { value: 0.07, quantity: 100 },
+        { value: 0.066, quantity: 100 },
         { value: 0.08, quantity: 100 },
       ],
     },
     exit: {
       type: PlanType.DIVIDEND,
-      dividend: [{ value: 0.06, quantity: 100 }],
+      dividend: [{ value: 0.055, quantity: 100 }],
     },
     strikePrice: {
       type: PlanType.DIVIDEND,
@@ -1423,7 +1423,7 @@ const stocks: StockItem[] = [
     maxPositionRatio: 0.05,
     plan: {
       type: PlanType.DIVIDEND,
-      dividend: [{ value: 0.05, quantity: 100 }],
+      dividend: [{ value: 0.048, quantity: 100 }],
     },
     exit: {
       type: PlanType.DIVIDEND,
@@ -1615,7 +1615,7 @@ const stocks: StockItem[] = [
     },
     exit: {
       type: PlanType.DIVIDEND,
-      dividend: [{ value: 0.035, quantity: 100 }],
+      dividend: [{ value: 0.04, quantity: 100 }],
     },
     strikePrice: {
       type: PlanType.DIVIDEND,
@@ -1846,7 +1846,7 @@ const stocks: StockItem[] = [
     },
     exit: {
       type: PlanType.PE,
-      pe: [{ value: 28, quantity: 100 }],
+      pe: [{ value: 20, quantity: 100 }],
     },
     strikePrice: {
       type: PlanType.PE,
@@ -2100,6 +2100,6 @@ const stocks: StockItem[] = [
  */
 
 /** 剩余现金（人民币），在持仓组合中作为"现金"显示，参与总市值和比例计算 */
-export const cash = ref(75563);
+export const cash = ref(78830);
 
 export { stocks };
