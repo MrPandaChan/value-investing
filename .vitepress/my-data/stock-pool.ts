@@ -152,14 +152,15 @@ const stocks: StockItem[] = [
     ],
     industry: Industry.INTERNET,
     qualityScore: 4.5,
+    sharesHeld: 100,
     dividendAdjust: 0.8,
     url: "/value-investing/industry/传媒/互联网平台/腾讯控股/",
     remark:
       "**稳定增长型**，景气度→，互联网公用事业，AI资本开支大，护城河深厚，中性情况下预计1%dy+10%eps=11%cagr，近期业绩可能承压，PE15左右合理",
     maxPositionRatio: 0.2,
     plan: {
-      type: PlanType.PRICE,
-      price: [{ value: 310, quantity: 100 }],
+      type: PlanType.PE,
+      pe: [{ value: 10, quantity: 100 }],
     },
     exit: {
       type: PlanType.PE,
@@ -2100,6 +2101,6 @@ const stocks: StockItem[] = [
  */
 
 /** 剩余现金（人民币），在持仓组合中作为"现金"显示，参与总市值和比例计算 */
-export const cash = ref(78830);
+export const cash = ref(57816);
 
 export { stocks };
