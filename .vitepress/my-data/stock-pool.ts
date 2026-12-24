@@ -154,6 +154,7 @@ const stocks: StockItem[] = [
     qualityScore: 4.5,
     sharesHeld: 100,
     dividendAdjust: 0.8,
+    cost: 343.893,
     url: "/value-investing/industry/传媒/互联网平台/腾讯控股/",
     remark:
       "**稳定增长型**，景气度→，互联网公用事业，AI资本开支大，护城河深厚，中性情况下预计1%dy+10%eps=11%cagr，近期业绩可能承压，PE15左右合理",
