@@ -1145,8 +1145,9 @@ const stocks: StockItem[] = [
     plan: {
       type: PlanType.DIVIDEND,
       dividend: [
-        { value: 0.054, quantity: 200 },
-        { value: 0.058, quantity: 400 },
+        { value: 0.05, quantity: 100 },
+        { value: 0.055, quantity: 200 },
+        { value: 0.06, quantity: 300 },
       ],
     },
     exit: {
