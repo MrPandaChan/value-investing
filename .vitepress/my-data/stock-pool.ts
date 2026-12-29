@@ -1913,6 +1913,34 @@ const stocks: StockItem[] = [
     },
   },
   {
+    // 创业板ETF易方达
+    code: "159915",
+    tags: [],
+    industry: Industry.ETF,
+    qualityScore: 2.5,
+    sharesHeld: 4000,
+    pricePrecision: 3,
+    remark: "历史估值低位时越跌越买",
+    maxPositionRatio: 0.03,
+    plan: {
+      type: PlanType.PRICE,
+      price: [
+        { value: 2.1, quantity: 6000 },
+        { value: 2.0, quantity: 8000 },
+        { value: 1.9, quantity: 10000 },
+        { value: 1.8, quantity: 10000 },
+      ],
+    },
+    exit: {
+      type: PlanType.PRICE,
+      price: [],
+    },
+    strikePrice: {
+      type: PlanType.PRICE,
+      value: 2,
+    },
+  },
+  {
     // 青岛啤酒
     code: "600600",
     tags: [
@@ -1983,6 +2011,6 @@ const stocks: StockItem[] = [
  */
 
 /** 剩余现金（人民币），在持仓组合中作为"现金"显示，参与总市值和比例计算 */
-export const cash = ref(276000);
+export const cash = ref(268000);
 
 export { stocks };
