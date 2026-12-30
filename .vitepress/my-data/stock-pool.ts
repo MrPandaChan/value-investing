@@ -257,7 +257,7 @@ const stocks: StockItem[] = [
     plan: {
       type: PlanType.DIVIDEND,
       dividend: [
-        { value: 0.063, quantity: 100 },
+        { value: 0.06, quantity: 100 },
         { value: 0.065, quantity: 100 },
       ],
     },
@@ -351,7 +351,7 @@ const stocks: StockItem[] = [
     maxPositionRatio: 0.1,
     plan: {
       type: PlanType.DIVIDEND,
-      dividend: [{ value: 0.052, quantity: 2000 }],
+      dividend: [{ value: 0.05, quantity: 1000 }],
     },
     exit: {
       type: PlanType.DIVIDEND,
@@ -372,8 +372,8 @@ const stocks: StockItem[] = [
     ],
     industry: Industry.SEAPORTS_AND_SERVICES,
     qualityScore: 3.5,
-    sharesHeld: 800,
-    cost: 6.781,
+    sharesHeld: 600,
+    cost: 5.252,
     url: "/value-investing/industry/交通运输/港口/青岛港/",
     remark:
       "**缓慢增长型**，景气度→，集装箱亮点液散承压，中性情况下预计4%dy+2%~4%eps=6%~8%cagr，股息率4%以上合理",
@@ -382,6 +382,7 @@ const stocks: StockItem[] = [
     plan: {
       type: PlanType.DIVIDEND,
       dividend: [
+        { value: 0.032, quantity: 200 },
         { value: 0.034, quantity: 300 },
         { value: 0.037, quantity: 400 },
         { value: 0.04, quantity: 500 },
@@ -1070,23 +1071,20 @@ const stocks: StockItem[] = [
       "**周期型（+类现金牛）**，景气度→，正常化归母 92 亿×8~11x=737~1,013 亿（21.3~29.2 元），现价 23.7 处于合理区间中部、无安全边际；市值<700 亿（20.2 元，正常化 7.6x）且库存/产量/毛利率未恶化才买入，16.5 元须证实成本韧性（毛利率>20%、OCF 为正、季度产量≥75 万吨）才算主仓，14 元（净现金占市值 35%）加满；绿电溢价尚未变成现金流，2027 海外供给拐点是最大变量",
     maxPositionRatio: 0.05,
     plan: {
-      type: PlanType.PRICE,
-      price: [
-        { value: 18, quantity: 100 },
-        { value: 16, quantity: 100 },
-        { value: 14, quantity: 100 },
+      type: PlanType.DIVIDEND,
+      dividend: [
+        { value: 0.07, quantity: 100 },
+        { value: 0.075, quantity: 200 },
+        { value: 0.08, quantity: 300 },
       ],
     },
     exit: {
-      type: PlanType.PRICE,
-      price: [
-        { value: 31.7, quantity: 100 },
-        { value: 38.9, quantity: 200 },
-      ],
+      type: PlanType.DIVIDEND,
+      dividend: [{ value: 0.05, quantity: 100 }],
     },
     strikePrice: {
-      type: PlanType.PRICE,
-      value: 20,
+      type: PlanType.DIVIDEND,
+      value: 0.07,
     },
   },
   {
@@ -1106,22 +1104,20 @@ const stocks: StockItem[] = [
       "**周期型（上行末段/顶部）**，景气度↘，正常化归母 60~70 亿×7~9x=18.7~28.0 元（基准 22~27），现价 24.2 属合理偏上、安全边际不足；<19 元（正常化 6.5x、PB 1.4、dy>5%）才分批建仓，<16 元接近悲观上沿加配，>30 元（峰值利润 7x、PB 2.3）逐步减仓；激励门槛隐含 2027~28 年均仅需 32.5 亿即可解锁，煤矿减值与自备电碳成本是长期折价项",
     maxPositionRatio: 0.03,
     plan: {
-      type: PlanType.PRICE,
-      price: [
-        { value: 17, quantity: 100 },
-        { value: 15, quantity: 100 },
+      type: PlanType.DIVIDEND,
+      dividend: [
+        { value: 0.05, quantity: 100 },
+        { value: 0.055, quantity: 200 },
+        { value: 0.06, quantity: 300 },
       ],
     },
     exit: {
-      type: PlanType.PRICE,
-      price: [
-        { value: 30, quantity: 100 },
-        { value: 36, quantity: 200 },
-      ],
+      type: PlanType.DIVIDEND,
+      dividend: [{ value: 0.03, quantity: 100 }],
     },
     strikePrice: {
-      type: PlanType.PRICE,
-      value: 19,
+      type: PlanType.DIVIDEND,
+      value: 0.05,
     },
   },
   {
@@ -1145,9 +1141,9 @@ const stocks: StockItem[] = [
     plan: {
       type: PlanType.DIVIDEND,
       dividend: [
-        { value: 0.05, quantity: 100 },
-        { value: 0.055, quantity: 200 },
-        { value: 0.06, quantity: 300 },
+        { value: 0.05, quantity: 200 },
+        { value: 0.055, quantity: 300 },
+        { value: 0.06, quantity: 400 },
       ],
     },
     exit: {
@@ -1401,7 +1397,7 @@ const stocks: StockItem[] = [
     },
     exit: {
       type: PlanType.DIVIDEND,
-      dividend: [{ value: 0.055, quantity: 100 }],
+      dividend: [{ value: 0.05, quantity: 100 }],
     },
     strikePrice: {
       type: PlanType.DIVIDEND,
@@ -2032,6 +2028,31 @@ const stocks: StockItem[] = [
     },
   },
   {
+    // 创业板ETF
+    code: "159915",
+    industry: Industry.ETF,
+    qualityScore: 3,
+    maxPositionRatio: 0.03,
+    pricePrecision: 3,
+    sharesHeld: 1400,
+    cost: 2.209,
+    plan: {
+      type: PlanType.PRICE,
+      price: [
+        { value: 2.1, quantity: 2000 },
+        { value: 2, quantity: 2600 },
+      ],
+    },
+    exit: {
+      type: PlanType.PRICE,
+      price: [],
+    },
+    strikePrice: {
+      type: PlanType.PRICE,
+      value: 2.18,
+    },
+  },
+  {
     // 青岛啤酒
     code: "600600",
     tags: [
@@ -2102,6 +2123,6 @@ const stocks: StockItem[] = [
  */
 
 /** 剩余现金（人民币），在持仓组合中作为"现金"显示，参与总市值和比例计算 */
-export const cash = ref(56088);
+export const cash = ref(54287);
 
 export { stocks };
