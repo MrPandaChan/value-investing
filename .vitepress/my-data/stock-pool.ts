@@ -1351,7 +1351,7 @@ const stocks: StockItem[] = [
     industry: Industry.BAIJIU,
     qualityScore: 3.5,
     sharesHeld: 300,
-    cost: 57.773,
+    cost: 56.605,
     url: "/value-investing/industry/食品饮料/白酒/古井贡/",
     dividendPerYear: 2,
     remark:
@@ -2123,6 +2123,6 @@ const stocks: StockItem[] = [
  */
 
 /** 剩余现金（人民币），在持仓组合中作为"现金"显示，参与总市值和比例计算 */
-export const cash = ref(54287);
+export const cash = ref(55000);
 
 export { stocks };
